@@ -13,6 +13,8 @@ Apply when editing `_posts/` or `_drafts/` markdown.
 - **No sentence titles.** Post `title`, `description` hooks that read like headlines, and Markdown `#` / `##` / `###` headings must be short labels (noun phrases, topic names, concrete nouns). Do **not** write them as full sentences, clause stacks, or AI-blog openers ("Getting X to talk to Y", "What this means for Z", "Why you should…", "So buy something better: what?", "A brief detour into…"). Prefer "FAT32", "Double NAT", "OpenWrt vs iStoreOS" over "Round 4: the gateway finally blinks". Body prose can be full sentences; titles cannot.
 - **No metaphors.** Do not compare training to ladders, journeys, machines that "become" something poetic, poisoning signals, nudging weights, looking up dictionaries, or similar. State the mechanism directly.
 - **No em dashes** (`—`). Use a period, comma, colon, or parentheses instead. Prefer ASCII hyphens for ranges (`1-8`), not en dashes.
+- **No agent process in the post.** `_posts/` and `_drafts/` must read as the finished (or near-finished) article for a human reader. Do **not** leave agent scratchpad, research diary, or editor-to-author notes in the markdown body or in HTML comments that ship with the draft. Banned patterns include: "I did not find…", "If you have a URL, drop it in and I will add it", "What I expect to write once…", "TODO after images land", "Note on Australia" style asides about search failures, "useful as institutional echo" self-commentary, and any second-person instructions to the site author. Also ban writer-only source staging labels: "Primary (cite for facts)", "Secondary (English, fair enough)", "Contrast only (meme framing)", "usable video", "fair enough", "do not cite for mechanism." Reader-facing source groups are fine when they name the content split plainly (e.g. "Accurate reporting" vs "Sensational coverage"). Keep missing assets, open questions, and source hunts in the chat (or a private note outside the post). Front matter stays normal YAML only; no meta after `title` beyond the usual fields (`date`, `tags`, `description`, `keywords`, `comments`, `glossary`, series keys).
+- **Show media bias; do not lecture geography.** When a post contrasts accurate reporting with sensational framing, use concrete titles, leads, and source groups ("Accurate reporting" / "Sensational coverage"). Do **not** moralize with "Western media" / "Western bias" as the claim. Let outlet names and headlines do that work.
 - **No AI-filler vocabulary.** Do not use these for style (technical API names like `reshape` are fine when they are real code):
 
   shape (as verb/noun for "form" or "influence"), prose, craft, landscape, journey, tapestry, delve, leverage, unlock, empower, robust, seamless / seamlessly, nuanced, holistic, vibrant, realm, paradigm, interplay, underscore, foster, showcase, pivotal, multifaceted, backdrop, lens, spirit, ladder, intuition (as a section label), "in one sentence", "the story is",
@@ -21,12 +23,13 @@ Apply when editing `_posts/` or `_drafts/` markdown.
 ## Voice and tone
 
 - **First person.** Prefer "I" for choices, mistakes, and procedures ("I rent a GPU for the epoch", "I have seen the base model and the adapter give the same wrong fact"). Avoid anonymous "one should" and corporate "we" unless the post is genuinely co-authored.
-- **Casual but academic.** Conversational enough to read like notes from someone who ran the experiment, still precise enough for a technical paper. Short clauses, concrete nouns, named objects (loss, logits, batch, weights). Mild asides and failure stories are fine; slang, hype, and pep-talk closings are not.
+- **Casual but academic.** Conversational enough to read like notes from someone who ran the experiment, still precise enough for a technical paper. Prefer full sentences with short clauses inside them. Concrete nouns, named objects (loss, logits, batch, weights). Mild asides and failure stories are fine; slang, hype, and pep-talk closings are not.
 - **Sound like a researcher who ships.** State what worked, what failed, and the numbers. Do not perform enthusiasm or solemnity.
+- **No staccato telegram prose.** Do not stack three-to-seven-word declarations as if they were a bullet list in paragraph form ("X prove Y. They are weak. Prefer Z."). Connect cause, evidence, and choice in ordinary sentences a human would say aloud.
 
 ## Prefer
 
-- Short declarative sentences. Name the object: loss, logits, targets, batch, model, weights.
+- Full sentences that still name the object: loss, logits, targets, batch, model, weights. Clarity beats punchy fragments.
 - Concrete numbers and tables over vague claims.
 - "Training feeds true prefixes" over figurative restatements of the same fact.
 - Keep glossary links and code blocks; strip ornamental framing around them.
@@ -45,3 +48,4 @@ Apply when editing `_posts/` or `_drafts/` markdown.
 1. Search the draft for `—` and remove every hit.
 2. Search for banned words above; rewrite those sentences.
 3. Read the post `title` and every `#` / `##` / `###`: if any is a full sentence, a "Getting…", "What…means", "Why…", or metaphorical label ("Putting the ladder together"), rename it to a short factual phrase ("FAT32", "Double NAT", "Summary").
+4. Search for agent-process residue: `TODO`, "I did not find", "drop it in", "once the PNGs", "If you have", "Primary (", "Secondary (", "Contrast only", "cite for facts", "fair enough", HTML comment scratchpads. Delete or rewrite into reader-facing prose; put unfinished work in chat instead.
