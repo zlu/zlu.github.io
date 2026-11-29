@@ -123,7 +123,7 @@ Use `$inline$` and `$$display$$` only. LaTeX `\(...\)` will not render in Marp.
 
 **Tables:** prefer bullets or a display `$$...$$` above a plain-language list. Pipe tables often mangle `$...$` (especially subscripts / `\mid`).
 
-Rounded table corners are on **corner cells** only (never `table { overflow: hidden; border-radius }`, which clips the first `th`). Theme forces ≥14px left padding on the first column so tight cheatsheet padding cannot pull header text into the curve.
+**Table corners are square** (`border-radius: 0`). Marp’s PDF path clips the first header cell when tables are rounded — do not add `border-radius` / `overflow: hidden` on `table` in deck-local CSS.
 
 ## Brand tokens
 
