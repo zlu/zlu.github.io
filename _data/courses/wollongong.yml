@@ -207,75 +207,138 @@ courses:
     a_cn: 有，本页有我们概念复习辅导课件的样例页。
 - code: CSIT127
   title: Networks and Communications
+  material: CSIT127-Networks and Communications
   theme: systems
-  meta_description_en: CSIT127 tutoring (Networks and Communications). Stuck on Layered models (OSI /
-    TCP-IP) and where each job lives? Bilingual Chinese/English help.
-  lead_en: 'CSIT127 Networks and Communications at University of Wollongong: Layered models (OSI / TCP-IP)
-    and where each job lives → Sockets, TCP vs UDP, and reliable delivery → Routing, addressing, and forwarding
-    intuition → HTTP/DNS and application-layer protocols…. Layers, packets, and failure modes blur until
-    you can trace one request end-to-end. Tutoring rebuilds that syllabus arc, then debugs the lab or
-    assignment where it breaks.'
-  lead_cn: 在卧龙岗大学上 CSIT127，主线是分层模型（OSI / TCP-IP）与各层职责 → Socket、TCP vs UDP 与可靠传输 → 路由、编址与转发直觉 → HTTP/DNS
-    与应用层协议。分层、报文和故障模式搅在一起，直到你能把一次请求从头跟到尾。辅导先重建这条大纲主线，再对着 Lab / 作业里断开的地方 debug。
-  overview_en: 'One-to-one tutoring for CSIT127 Networks and Communications at University of Wollongong.
-    Covered topics: Layered models (OSI / TCP-IP) and where each job lives; Sockets, TCP vs UDP, and reliable
-    delivery; Routing, addressing, and forwarding intuition; HTTP/DNS and application-layer protocols;
-    Congestion, flow control, and performance trade-offs. Bring your brief, failing test, lecture slide
-    screenshot, or the topic name you are stuck on.'
-  overview_cn: CSIT127（卧龙岗大学）一对一辅导。覆盖主题包括分层模型（OSI / TCP-IP）与各层职责、Socket、TCP vs UDP 与可靠传输、路由、编址与转发直觉、HTTP/DNS
-    与应用层协议。预约时请带上 brief、失败测例、卡住的课件截图，或主题名。
+  meta_description_en: CSIT127 tutoring (Networks and Communications, UOW). Stuck on signals, OSI/TCP-IP
+    layers, subnetting, Wireshark labs, or network design? Bilingual help.
+  lead_en: 'CSIT127 Networks and Communications at University of Wollongong introduces data communications
+    for a business-user path: data and signals, transmission media, LANs and internetworking, applications,
+    wireless, then security and management. Students stall when technique names are memorised without
+    a path story — OSI vs TCP/IP mixed, subnet edges wrong, lab captures that never become a claim, or
+    a group design that lists gear without addressing logic. Tutoring rebuilds that syllabus arc, then
+    drills the quiz, lab, or project brief where it breaks.'
+  lead_cn: 在卧龙岗大学上 CSIT127，主线是面向商务用户的数据通信：数据与信号 → 传输介质 → 局域网与互联 → 应用、无线，再到安全与管理。常见卡点是只会背技术名不会讲路径——OSI
+    与 TCP/IP 搅在一起、子网边界算错、抓包变不成结论，或小组设计只堆设备没有地址逻辑。辅导先重建大纲主线，再对着测验、Lab 或项目 brief 断开的地方练。
+  overview_en: 'One-to-one tutoring for CSIT127 Networks and Communications at University of Wollongong
+    (also delivered through the SIM programme). Covered topics: Fundamentals of data and signals — encoding
+    vs modulation; Transmission media and LAN / WAN technology choices; Layered models (OSI / TCP-IP)
+    and where each job lives; Internetworking — IP addressing, subnetting, and routing intuition; Frames,
+    errors, and reading lab / packet evidence; Wireless, network security, and small-business design write-ups.
+    Bring your brief, failing lab, lecture slide screenshot, or the topic name you are stuck on. Sample
+    slides from our concept-review tutoring deck are below.'
+  overview_cn: CSIT127（卧龙岗大学；亦在 SIM 项目授课）一对一辅导。覆盖主题包括数据与信号基础 — 编码 vs 调制、传输介质与 LAN / WAN 选型、分层模型（OSI /
+    TCP-IP）与各层职责、互联 — IP 编址 / 子网 / 路由直觉、帧与差错及读 Lab / 报文证据、无线 / 网络安全与小型企业组网写作。预约时请带上 brief、失败 Lab、卡住的课件截图，或主题名。下方有我们概念复习辅导课件的样例页。
   topics:
+  - en: Fundamentals of data and signals — encoding vs modulation
+    cn: 数据与信号基础 — 编码 vs 调制
+  - en: Transmission media and LAN / WAN technology choices
+    cn: 传输介质与 LAN / WAN 技术选型
   - en: Layered models (OSI / TCP-IP) and where each job lives
     cn: 分层模型（OSI / TCP-IP）与各层职责
-  - en: Sockets, TCP vs UDP, and reliable delivery
-    cn: Socket、TCP vs UDP 与可靠传输
-  - en: Routing, addressing, and forwarding intuition
-    cn: 路由、编址与转发直觉
-  - en: HTTP/DNS and application-layer protocols
-    cn: HTTP/DNS 与应用层协议
-  - en: Congestion, flow control, and performance trade-offs
-    cn: 拥塞、流控与性能权衡
-  - en: Lab traces — Wireshark / packet walks when required
-    cn: 需要时的抓包 / 报文走读 Lab
+  - en: Internetworking — IP addressing, subnetting, and routing intuition
+    cn: 互联 — IP 编址、子网与路由直觉
+  - en: Frames, errors, and reading lab / packet evidence
+    cn: 帧、差错与读 Lab / 报文证据
+  - en: Wireless, network security, and small-business design write-ups
+    cn: 无线、网络安全与小型企业组网写作
   stuck:
-  - en: Mixing app vs transport vs network layer when debugging
-    cn: 排查时把应用 / 传输 / 网络层搅在一起
-  - en: Socket code almost works; handshake or timeout edges fail
-    cn: Socket 差不多能跑；握手或超时边界挂掉
-  - en: Protocol diagrams look familiar until the exam scenario is new
-    cn: 协议图课上眼熟，考试换场景就不会读
+  - en: Modulation / encoding names memorised; conversion case under exam pressure is wrong
+    cn: 调制 / 编码名称背过了，限时换算案例却选错
+  - en: OSI seven and TCP/IP five collapse into one blurry stack
+    cn: OSI 七层和 TCP/IP 五层搅成一锅糊
+  - en: Subnet questions fail on mask boundaries or usable-host edges
+    cn: 子网题在掩码边界或可用主机范围挂掉
+  - en: Lab capture collected; report cannot name what the frames prove
+    cn: Lab 抓包有了，报告说不清帧证明了什么
+  - en: Group network design lists gear without a justified addressing plan
+    cn: 小组组网只堆设备，没有说得通的地址规划
   session_angles:
-  - en: Trace one packet path before changing socket code
-    cn: 改 Socket 代码前先跟完一条报文路径
-  - en: Name the layer that owns the failure
-    cn: 先说出故障属于哪一层
+  - en: Name data type → signal type before picking a technique
+    cn: 先说数据类型 → 信号类型，再选技术
+  - en: Trace one packet path and name the layer that owns the failure
+    cn: 跟完一条报文路径，先说出故障属于哪一层
+  - en: 'Subnet on paper: network, broadcast, first/last host, then check'
+    cn: 纸上算子网：网络号、广播、首尾主机，再核对
   tutoring:
-  - en: 'Lecture sync for CSIT127: bilingual walkthrough of Layered models (OSI / TCP-IP) and where each
-      job lives → Sockets, TCP vs UDP, and reliable delivery → Routing, addressing, and forwarding intuition
-      → HTTP/DNS and application-layer protocols so tutorial language matches.'
-    cn: 按 CSIT127 同步跟课：用中英双语把「分层模型（OSI / TCP-IP）与各层职责 → Socket、TCP vs UDP 与可靠传输 → 路由、编址与转发直觉」讲透，对齐 tutorial
-      用语。
-  - en: 'Assignments / labs: approach review and live debug (you at the keyboard).'
-    cn: 作业 / Lab：拆 brief、梳思路，现场 debug（你来操作键盘）。
-  - en: 'Exam prep: timed drills on Layered models (OSI / TCP-IP) and where each job lives question shapes
-      for this course.'
-    cn: 考前突击：按本课「分层模型（OSI / TCP-IP）与各层职责」等题型做限时练习。
+  - en: 'Lecture sync for CSIT127: bilingual walkthrough of signals → media → networking / internetworking
+      → apps, wireless, and security so tutorial language matches.'
+    cn: 按 CSIT127 同步跟课：用中英双语把「信号 → 介质 → 组网 / 互联 → 应用、无线与安全」讲透，对齐 tutorial 用语。
+  - en: 'Labs / quizzes: approach review and live debug on packet traces, ping paths, and subnet drills
+      (you at the keyboard).'
+    cn: Lab / 测验：拆思路，现场对着抓包、ping 路径与子网练习 debug（你来操作键盘）。
+  - en: 'Major project / exam prep: small-business network design structure and timed drills on layer,
+      signal, and addressing question shapes.'
+    cn: 大作业 / 考前：梳小型企业组网设计结构，并按分层、信号与编址题型做限时练习。
   faq:
   - q_en: What does CSIT127 cover?
     q_cn: CSIT127 学什么？
-    a_en: Layered models (OSI / TCP-IP) and where each job lives; Sockets, TCP vs UDP, and reliable delivery;
-      Routing, addressing, and forwarding intuition; HTTP/DNS and application-layer protocols…. Say which
-      week or assessment you are on when booking.
-    a_cn: 分层模型（OSI / TCP-IP）与各层职责、Socket、TCP vs UDP 与可靠传输、路由、编址与转发直觉、HTTP/DNS 与应用层协议。预约时说明你卡在哪一周或哪次评估。
+    a_en: Fundamentals of data and signals; Transmission media and LAN / WAN choices; Layered models (OSI
+      / TCP-IP); Internetworking — IP, subnetting, routing; Frames / lab evidence; Wireless, security,
+      and design write-ups…. Say which week or assessment you are on when booking.
+    a_cn: 数据与信号基础、传输介质与 LAN / WAN 选型、分层模型（OSI / TCP-IP）、互联 — IP / 子网 / 路由、帧 / Lab 证据、无线 / 安全与组网写作。预约时说明你卡在哪一周或哪次评估。
+  - q_en: Do you also tutor the SIM offering of CSIT127?
+    q_cn: SIM 开的 CSIT127 也辅导吗？
+    a_en: Yes — same UOW subject code. Book under Wollongong or SIM and say which campus / session you
+      are in.
+    a_cn: 是 — 同一门卧龙岗课号。可按 Wollongong 或 SIM 预约，并说明校区 / 学期。
   - q_en: What should I bring to the first session?
     q_cn: 第一次课前准备什么？
-    a_en: School, course code, deadline, plus your brief/PDF, code, or a screenshot of the lecture slide
-      you are stuck on.
-    a_cn: 学校、课号、截止日期，再加上 brief/PDF、代码，或卡住的那页课件截图。
+    a_en: School, course code, deadline, plus your brief/PDF, lab screenshot, Wireshark filter, or the
+      lecture slide you are stuck on.
+    a_cn: 学校、课号、截止日期，再加上 brief/PDF、Lab 截图、Wireshark 过滤条件，或卡住的那页课件截图。
   - q_en: Are sample slides available?
     q_cn: 有辅导课件样例吗？
     a_en: Yes — sample pages from our concept-review tutoring deck are on this page.
     a_cn: 有，本页有我们概念复习辅导课件的样例页。
+  sample_slides:
+    title_en: CSIT127 — sample slides
+    title_cn: CSIT127 — 辅导课件样例
+    lead_en: Title, Roadmap, Analog vs digital · two vocabularies, Encoding vs modulation, IP vs MAC ·
+      scope check, Lab habit · one packet path from our networking tutoring deck.
+    lead_cn: 我们网络辅导课件中的样例页：Title、Roadmap、Analog vs digital · two vocabularies、Encoding vs modulation、IP
+      vs MAC · scope check、Lab habit · one packet path。
+    bullets:
+    - en: Data and signals — encoding vs modulation
+      cn: 数据与信号 — 编码 vs 调制
+    - en: TCP/IP and OSI layer jobs on one path
+      cn: TCP/IP 与 OSI 各层职责（一条路径）
+    - en: Frames, noise, and error-detection habits
+      cn: 帧、噪声与差错检测习惯
+    - en: IP vs MAC, subnetting, and lab packet walks
+      cn: IP vs MAC、子网与 Lab 报文走读
+    slides:
+    - src: /assets/teach/sim/csit127/sample/01-title.webp
+      alt_en: CSIT127 tutoring · Title
+      alt_cn: CSIT127 辅导课件 · 封面
+      caption_en: Title
+      caption_cn: 封面
+    - src: /assets/teach/sim/csit127/sample/02-roadmap.webp
+      alt_en: CSIT127 tutoring · Roadmap
+      alt_cn: CSIT127 辅导课件 · 路线图
+      caption_en: Roadmap
+      caption_cn: 路线图
+    - src: /assets/teach/sim/csit127/sample/03-analog-vs-digital-two-vocabularies.webp
+      alt_en: CSIT127 tutoring · Analog vs digital · two vocabularies
+      alt_cn: CSIT127 辅导课件 · Analog vs digital · two vocabularies
+      caption_en: Analog vs digital · two vocabularies
+      caption_cn: Analog vs digital · two vocabularies
+    - src: /assets/teach/sim/csit127/sample/04-encoding-vs-modulation.webp
+      alt_en: CSIT127 tutoring · Encoding vs modulation
+      alt_cn: CSIT127 辅导课件 · Encoding vs modulation
+      caption_en: Encoding vs modulation
+      caption_cn: Encoding vs modulation
+    - src: /assets/teach/sim/csit127/sample/05-ip-vs-mac-scope-check.webp
+      alt_en: CSIT127 tutoring · IP vs MAC · scope check
+      alt_cn: CSIT127 辅导课件 · IP vs MAC · scope check
+      caption_en: IP vs MAC · scope check
+      caption_cn: IP vs MAC · scope check
+    - src: /assets/teach/sim/csit127/sample/06-lab-habit-one-packet-path.webp
+      alt_en: CSIT127 tutoring · Lab habit · one packet path
+      alt_cn: CSIT127 辅导课件 · Lab habit · one packet path
+      caption_en: Lab habit · one packet path
+      caption_cn: Lab habit · one packet path
+    cta_en: Book tutoring on WeChat
+    cta_cn: 微信预约辅导
 - code: CSCI203
   title: Algorithms and Data Structures
   theme: algorithms
