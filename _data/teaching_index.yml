@@ -202,6 +202,7 @@ universities:
 - folder: sim
   admin_slug: sim
   materials:
+  - CSIT127-Networks and Communications
   - ITSD010 Computing and Cybersecurity Fundamentals
 - folder: sjsu
   admin_slug: san-jose-state-university
@@ -402,6 +403,10 @@ universities:
   admin_slug: western-university
   materials:
   - ds1000b-data-science-concepts
+- folder: wollongong
+  admin_slug: wollongong
+  materials:
+  - CSIT127-Networks and Communications
 - folder: 北师大
   admin_slug: beijing-normal-university
   materials:

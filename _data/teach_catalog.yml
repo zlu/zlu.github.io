@@ -2,8 +2,8 @@ source: Admin _data/courses + linked private teaching/ metadata
 policy: Class files stay private. Run with --write-links to persist empty teaching_folder/material
   into admin YAML.
 university_count: 91
-course_count: 704
-linked_course_count: 177
+course_count: 705
+linked_course_count: 179
 universities:
 - slug: unsw
   university: University of New South Wales
@@ -207,12 +207,12 @@ universities:
     - en: web front-end
       cn: 前端
     shape:
-      pdf: 418
+      pdf: 419
       slides: 0
       notebooks: 1
       code: 216
-      notes_md: 10
-      total_content_files: 725
+      notes_md: 11
+      total_content_files: 727
       week_span:
       - 1
       - 13
@@ -220,7 +220,7 @@ universities:
       exam_prep_materials: true
       assignment_lab_materials: true
       weekly_lecture_arc: true
-    depth_score: 748
+    depth_score: 750
   - code: COMP3311
     title: Database Systems
     material: ''
@@ -496,18 +496,18 @@ universities:
     link: material field
     topics: []
     shape:
-      pdf: 1
+      pdf: 2
       slides: 0
       notebooks: 0
       code: 0
-      notes_md: 1
-      total_content_files: 2
+      notes_md: 2
+      total_content_files: 4
       week_span: null
     signals:
       exam_prep_materials: false
       assignment_lab_materials: true
       weekly_lecture_arc: false
-    depth_score: 5
+    depth_score: 7
   - code: INFO3616
     title: Security Engineering
     material: info3616
@@ -581,7 +581,7 @@ universities:
     exam_prep_materials: true
     assignment_lab_materials: true
     weekly_lecture_arc: true
-  total_depth: 1810
+  total_depth: 1814
   coverage_summary_en: 'Bilingual tutoring across 17 course(s) at this school. Lecture
     catch-up. Assignment / lab debug sessions. Exam-prep drills. Typical themes: operating
     systems, memory / pointers, lists / stacks / queues, algorithms.'
@@ -842,18 +842,18 @@ universities:
     - en: Python
       cn: Python
     shape:
-      pdf: 2
+      pdf: 3
       slides: 0
       notebooks: 0
       code: 0
-      notes_md: 0
-      total_content_files: 2
+      notes_md: 1
+      total_content_files: 4
       week_span: null
     signals:
       exam_prep_materials: false
       assignment_lab_materials: false
       weekly_lecture_arc: false
-    depth_score: 2
+    depth_score: 4
   topics:
   - *id016
   - *id017
@@ -871,170 +871,12 @@ universities:
     exam_prep_materials: true
     assignment_lab_materials: true
     weekly_lecture_arc: true
-  total_depth: 784
+  total_depth: 786
   coverage_summary_en: 'Bilingual tutoring across 9 course(s) at this school. Lecture
     catch-up. Assignment / lab debug sessions. Exam-prep drills. Typical themes: databases,
     APIs / HTTP, web front-end, Java.'
   coverage_summary_cn: 本校可辅导约 9 门相关课程。可同步跟课答疑。作业 / Lab 拆题与 debug。考前突击。常见主题：数据库、API
     / HTTP、前端、Java。。
-- slug: stanford
-  university: Stanford University
-  teaching_folder: stanford
-  hand_curated: true
-  course_count: 10
-  linked_course_count: 2
-  courses:
-  - code: CS106A
-    title: Programming Methodology
-    material: cs106a
-    link: material field
-    topics:
-    - &id028
-      en: OOP
-      cn: 面向对象
-    - en: web front-end
-      cn: 前端
-    - en: exam prep
-      cn: 考前突击
-    shape:
-      pdf: 0
-      slides: 0
-      notebooks: 0
-      code: 0
-      notes_md: 0
-      total_content_files: 2
-      week_span:
-      - 20
-      - 20
-    signals:
-      exam_prep_materials: true
-      assignment_lab_materials: false
-      weekly_lecture_arc: true
-    depth_score: 10
-  - code: CS106B
-    title: Programming Abstractions
-    material: ''
-    link: unlinked
-    topics: []
-    shape: {}
-    signals: {}
-    depth_score: 0
-  - code: CS107
-    title: Computer Organization and Systems
-    material: ''
-    link: unlinked
-    topics: []
-    shape: {}
-    signals: {}
-    depth_score: 0
-  - code: CS109
-    title: Introduction to Probability for Computer Scientists
-    material: ''
-    link: unlinked
-    topics: []
-    shape: {}
-    signals: {}
-    depth_score: 0
-  - code: CS110
-    title: Principles of Computer Systems
-    material: ''
-    link: unlinked
-    topics: []
-    shape: {}
-    signals: {}
-    depth_score: 0
-  - code: CS161
-    title: Design and Analysis of Algorithms
-    material: ''
-    link: unlinked
-    topics: []
-    shape: {}
-    signals: {}
-    depth_score: 0
-  - code: CS221
-    title: 'Artificial Intelligence: Principles and Techniques'
-    material: cs221-ai-principles-and-techniques
-    link: material field
-    topics:
-    - &id029
-      en: web front-end
-      cn: 前端
-    - &id031
-      en: assignments / labs
-      cn: 作业 / Lab
-    - &id030
-      en: exam prep
-      cn: 考前突击
-    - &id032
-      en: stats / probability
-      cn: 统计 / 概率
-    - &id033
-      en: graphs
-      cn: 图算法
-    - &id034
-      en: networking
-      cn: 计算机网络
-    - &id035
-      en: machine learning
-      cn: 机器学习
-    shape:
-      pdf: 206
-      slides: 0
-      notebooks: 1
-      code: 273
-      notes_md: 8
-      total_content_files: 671
-      week_span:
-      - 1
-      - 10
-    signals:
-      exam_prep_materials: true
-      assignment_lab_materials: true
-      weekly_lecture_arc: true
-    depth_score: 709
-  - code: CS229
-    title: Machine Learning
-    material: cs229-machine-learning
-    link: material field missing on disk
-    topics: []
-    shape: {}
-    signals: {}
-    depth_score: 0
-  - code: CS230
-    title: Deep Learning
-    material: ''
-    link: unlinked
-    topics: []
-    shape: {}
-    signals: {}
-    depth_score: 0
-  - code: CS231N
-    title: Deep Learning for Computer Vision
-    material: ''
-    link: unlinked
-    topics: []
-    shape: {}
-    signals: {}
-    depth_score: 0
-  topics:
-  - *id028
-  - *id029
-  - *id030
-  - *id031
-  - *id032
-  - *id033
-  - *id034
-  - *id035
-  signals:
-    exam_prep_materials: true
-    assignment_lab_materials: true
-    weekly_lecture_arc: true
-  total_depth: 719
-  coverage_summary_en: 'Bilingual tutoring across 2 course(s) at this school. Lecture
-    catch-up. Assignment / lab debug sessions. Exam-prep drills. Typical themes: OOP,
-    web front-end, exam prep, assignments / labs.'
-  coverage_summary_cn: 本校可辅导约 2 门相关课程。可同步跟课答疑。作业 / Lab 拆题与 debug。考前突击。常见主题：面向对象、前端、考前突击、作业
-    / Lab。。
 - slug: university-of-sydney
   university: University of Sydney
   teaching_folder: u-sydney
@@ -1046,29 +888,29 @@ universities:
     title: Distributed Systems
     material: distributed systems
     link: material field
-    topics: &id036
-    - &id042
+    topics: &id028
+    - &id034
       en: distributed systems
       cn: 分布式系统
-    - &id043
+    - &id035
       en: operating systems
       cn: 操作系统
     - en: computer architecture
       cn: 计算机体系结构
     - en: exam prep
       cn: 考前突击
-    - &id046
+    - &id038
       en: security
       cn: 安全
-    - &id047
+    - &id039
       en: networking
       cn: 计算机网络
     - en: OOP
       cn: 面向对象
-    - &id049
+    - &id041
       en: web / JS
       cn: Web / JS
-    shape: &id037
+    shape: &id029
       pdf: 16
       slides: 2
       notebooks: 0
@@ -1078,7 +920,7 @@ universities:
       week_span:
       - 1
       - 12
-    signals: &id038
+    signals: &id030
       exam_prep_materials: true
       assignment_lab_materials: true
       weekly_lecture_arc: true
@@ -1087,14 +929,14 @@ universities:
     title: Object-Oriented Programming
     material: info-1113-java
     link: material field
-    topics: &id039
-    - &id050
+    topics: &id031
+    - &id042
       en: Java
       cn: Java
-    - &id048
+    - &id040
       en: OOP
       cn: 面向对象
-    shape: &id040
+    shape: &id032
       pdf: 14
       slides: 0
       notebooks: 0
@@ -1104,7 +946,7 @@ universities:
       week_span:
       - 1
       - 11
-    signals: &id041
+    signals: &id033
       exam_prep_materials: false
       assignment_lab_materials: false
       weekly_lecture_arc: true
@@ -1123,18 +965,18 @@ universities:
     link: material field
     topics: []
     shape:
-      pdf: 1
+      pdf: 2
       slides: 0
       notebooks: 0
       code: 0
-      notes_md: 1
-      total_content_files: 2
+      notes_md: 2
+      total_content_files: 4
       week_span: null
     signals:
       exam_prep_materials: false
       assignment_lab_materials: false
       weekly_lecture_arc: false
-    depth_score: 2
+    depth_score: 4
   - code: ELEC1601/ELEC9601
     title: Intro to Computer System
     material: ''
@@ -1313,25 +1155,25 @@ universities:
     title: Distributed Systems
     material: distributed systems
     link: material field
-    topics: *id036
-    shape: *id037
-    signals: *id038
+    topics: *id028
+    shape: *id029
+    signals: *id030
     depth_score: 82
   - code: SOFT2201
     title: Software Construction / Design
     material: soft2201-comp9201
     link: material field
     topics:
-    - &id045
+    - &id037
       en: exam prep
       cn: 考前突击
-    - &id052
+    - &id044
       en: software engineering
       cn: 软件工程
-    - &id051
+    - &id043
       en: assignments / labs
       cn: 作业 / Lab
-    - &id053
+    - &id045
       en: web front-end
       cn: 前端
     shape:
@@ -1353,16 +1195,16 @@ universities:
     title: Object-Oriented Programming
     material: info-1113-java
     link: material field
-    topics: *id039
-    shape: *id040
-    signals: *id041
+    topics: *id031
+    shape: *id032
+    signals: *id033
     depth_score: 52
   - code: MKTG1011
     title: Fundamentals of Marketing Analytics
     material: MKTG1011-Foundamentals of Marketing Analytics
     link: material field
     topics:
-    - &id044
+    - &id036
       en: computer architecture
       cn: 计算机体系结构
     shape:
@@ -1399,10 +1241,167 @@ universities:
       weekly_lecture_arc: true
     depth_score: 23
   topics:
+  - *id034
+  - *id035
+  - *id036
+  - *id037
+  - *id038
+  - *id039
+  - *id040
+  - *id041
   - *id042
   - *id043
   - *id044
   - *id045
+  signals:
+    exam_prep_materials: true
+    assignment_lab_materials: true
+    weekly_lecture_arc: true
+  total_depth: 721
+  coverage_summary_en: 'Bilingual tutoring across 11 course(s) at this school. Lecture
+    catch-up. Assignment / lab debug sessions. Exam-prep drills. Typical themes: distributed
+    systems, operating systems, computer architecture, exam prep.'
+  coverage_summary_cn: 本校可辅导约 11 门相关课程。可同步跟课答疑。作业 / Lab 拆题与 debug。考前突击。常见主题：分布式系统、操作系统、计算机体系结构、考前突击。。
+- slug: stanford
+  university: Stanford University
+  teaching_folder: stanford
+  hand_curated: true
+  course_count: 10
+  linked_course_count: 2
+  courses:
+  - code: CS106A
+    title: Programming Methodology
+    material: cs106a
+    link: material field
+    topics:
+    - &id046
+      en: OOP
+      cn: 面向对象
+    - en: web front-end
+      cn: 前端
+    - en: exam prep
+      cn: 考前突击
+    shape:
+      pdf: 0
+      slides: 0
+      notebooks: 0
+      code: 0
+      notes_md: 0
+      total_content_files: 2
+      week_span:
+      - 20
+      - 20
+    signals:
+      exam_prep_materials: true
+      assignment_lab_materials: false
+      weekly_lecture_arc: true
+    depth_score: 10
+  - code: CS106B
+    title: Programming Abstractions
+    material: ''
+    link: unlinked
+    topics: []
+    shape: {}
+    signals: {}
+    depth_score: 0
+  - code: CS107
+    title: Computer Organization and Systems
+    material: ''
+    link: unlinked
+    topics: []
+    shape: {}
+    signals: {}
+    depth_score: 0
+  - code: CS109
+    title: Introduction to Probability for Computer Scientists
+    material: ''
+    link: unlinked
+    topics: []
+    shape: {}
+    signals: {}
+    depth_score: 0
+  - code: CS110
+    title: Principles of Computer Systems
+    material: ''
+    link: unlinked
+    topics: []
+    shape: {}
+    signals: {}
+    depth_score: 0
+  - code: CS161
+    title: Design and Analysis of Algorithms
+    material: ''
+    link: unlinked
+    topics: []
+    shape: {}
+    signals: {}
+    depth_score: 0
+  - code: CS221
+    title: 'Artificial Intelligence: Principles and Techniques'
+    material: cs221-ai-principles-and-techniques
+    link: material field
+    topics:
+    - &id047
+      en: web front-end
+      cn: 前端
+    - &id049
+      en: assignments / labs
+      cn: 作业 / Lab
+    - &id048
+      en: exam prep
+      cn: 考前突击
+    - &id050
+      en: stats / probability
+      cn: 统计 / 概率
+    - &id051
+      en: graphs
+      cn: 图算法
+    - &id052
+      en: networking
+      cn: 计算机网络
+    - &id053
+      en: machine learning
+      cn: 机器学习
+    shape:
+      pdf: 206
+      slides: 0
+      notebooks: 1
+      code: 273
+      notes_md: 8
+      total_content_files: 671
+      week_span:
+      - 1
+      - 10
+    signals:
+      exam_prep_materials: true
+      assignment_lab_materials: true
+      weekly_lecture_arc: true
+    depth_score: 709
+  - code: CS229
+    title: Machine Learning
+    material: cs229-machine-learning
+    link: material field missing on disk
+    topics: []
+    shape: {}
+    signals: {}
+    depth_score: 0
+  - code: CS230
+    title: Deep Learning
+    material: ''
+    link: unlinked
+    topics: []
+    shape: {}
+    signals: {}
+    depth_score: 0
+  - code: CS231N
+    title: Deep Learning for Computer Vision
+    material: ''
+    link: unlinked
+    topics: []
+    shape: {}
+    signals: {}
+    depth_score: 0
+  topics:
   - *id046
   - *id047
   - *id048
@@ -1416,10 +1415,11 @@ universities:
     assignment_lab_materials: true
     weekly_lecture_arc: true
   total_depth: 719
-  coverage_summary_en: 'Bilingual tutoring across 11 course(s) at this school. Lecture
-    catch-up. Assignment / lab debug sessions. Exam-prep drills. Typical themes: distributed
-    systems, operating systems, computer architecture, exam prep.'
-  coverage_summary_cn: 本校可辅导约 11 门相关课程。可同步跟课答疑。作业 / Lab 拆题与 debug。考前突击。常见主题：分布式系统、操作系统、计算机体系结构、考前突击。。
+  coverage_summary_en: 'Bilingual tutoring across 2 course(s) at this school. Lecture
+    catch-up. Assignment / lab debug sessions. Exam-prep drills. Typical themes: OOP,
+    web front-end, exam prep, assignments / labs.'
+  coverage_summary_cn: 本校可辅导约 2 门相关课程。可同步跟课答疑。作业 / Lab 拆题与 debug。考前突击。常见主题：面向对象、前端、考前突击、作业
+    / Lab。。
 - slug: carnegie-mellon-university
   university: Carnegie Mellon University
   teaching_folder: cmu
@@ -1844,18 +1844,18 @@ universities:
     - en: networking
       cn: 计算机网络
     shape:
-      pdf: 1
+      pdf: 2
       slides: 0
       notebooks: 0
       code: 1
-      notes_md: 0
-      total_content_files: 2
+      notes_md: 1
+      total_content_files: 4
       week_span: null
     signals:
       exam_prep_materials: false
       assignment_lab_materials: false
       weekly_lecture_arc: false
-    depth_score: 2
+    depth_score: 4
   - code: FIT2014
     title: Theory of Computation
     material: ''
@@ -1921,7 +1921,7 @@ universities:
     exam_prep_materials: true
     assignment_lab_materials: true
     weekly_lecture_arc: true
-  total_depth: 521
+  total_depth: 523
   coverage_summary_en: 'Bilingual tutoring across 9 course(s) at this school. Lecture
     catch-up. Assignment / lab debug sessions. Exam-prep drills. Typical themes: OOP,
     assignments / labs, machine learning, algorithms.'
@@ -2784,6 +2784,236 @@ universities:
     / lab debug sessions. Exam-prep drills. Typical themes: security, networking,
     web front-end, exam prep.'
   coverage_summary_cn: 本校可辅导约 2 门相关课程。作业 / Lab 拆题与 debug。考前突击。常见主题：安全、计算机网络、前端、考前突击。。
+- slug: uts
+  university: University of Technology Sydney
+  teaching_folder: uts
+  hand_curated: true
+  course_count: 12
+  linked_course_count: 5
+  courses:
+  - code: '31251'
+    title: Data Structures and Algorithms
+    material: ''
+    link: unlinked
+    topics: []
+    shape: {}
+    signals: {}
+    depth_score: 0
+  - code: '31257'
+    title: Information System Development Methodologies
+    material: ''
+    link: unlinked
+    topics: []
+    shape: {}
+    signals: {}
+    depth_score: 0
+  - code: '32513'
+    title: Advanced Data Analytics Algorithms
+    material: ''
+    link: unlinked
+    topics: []
+    shape: {}
+    signals: {}
+    depth_score: 0
+  - code: '32555'
+    title: Fundamentals of Software Development
+    material: ''
+    link: unlinked
+    topics: []
+    shape: {}
+    signals: {}
+    depth_score: 0
+  - code: '41025'
+    title: Introduction to Software Development
+    material: ''
+    link: unlinked
+    topics: []
+    shape: {}
+    signals: {}
+    depth_score: 0
+  - code: '42028'
+    title: Deep Learning and Convolutional Neural Networks
+    material: ''
+    link: unlinked
+    topics: []
+    shape: {}
+    signals: {}
+    depth_score: 0
+  - code: '42913'
+    title: Social and Information Network Analysis
+    material: ''
+    link: unlinked
+    topics: []
+    shape: {}
+    signals: {}
+    depth_score: 0
+  - code: IDBF001
+    title: Database Fundamentals
+    material: IDBF001-database foundamentals
+    link: material field
+    topics:
+    - en: databases
+      cn: 数据库
+    - &id121
+      en: SQL / databases
+      cn: SQL / 数据库
+    - en: exam prep
+      cn: 考前突击
+    - en: assignments / labs
+      cn: 作业 / Lab
+    shape:
+      pdf: 12
+      slides: 0
+      notebooks: 0
+      code: 0
+      notes_md: 5
+      total_content_files: 26
+      week_span:
+      - 7
+      - 7
+    signals:
+      exam_prep_materials: true
+      assignment_lab_materials: true
+      weekly_lecture_arc: true
+    depth_score: 37
+  - code: INEF001
+    title: Networking Fundamentals
+    material: INEF001-networking
+    link: material field
+    topics:
+    - &id124
+      en: networking
+      cn: 计算机网络
+    - en: assignments / labs
+      cn: 作业 / Lab
+    - &id125
+      en: APIs / HTTP
+      cn: API / HTTP
+    - en: databases
+      cn: 数据库
+    - &id126
+      en: operating systems
+      cn: 操作系统
+    - en: web front-end
+      cn: 前端
+    shape:
+      pdf: 15
+      slides: 0
+      notebooks: 0
+      code: 6
+      notes_md: 10
+      total_content_files: 44
+      week_span:
+      - 1
+      - 11
+    signals:
+      exam_prep_materials: false
+      assignment_lab_materials: true
+      weekly_lecture_arc: true
+    depth_score: 80
+  - code: IPRO001
+    title: Programming 1
+    material: programming1-IPRO001
+    link: material field
+    topics:
+    - en: exam prep
+      cn: 考前突击
+    shape:
+      pdf: 3
+      slides: 0
+      notebooks: 0
+      code: 0
+      notes_md: 1
+      total_content_files: 4
+      week_span: null
+    signals:
+      exam_prep_materials: true
+      assignment_lab_materials: false
+      weekly_lecture_arc: false
+    depth_score: 9
+  - code: IPRO002
+    title: Programming 2
+    material: programming2-IPRO002
+    link: material field
+    topics:
+    - en: exam prep
+      cn: 考前突击
+    - en: Java
+      cn: Java
+    - &id120
+      en: databases
+      cn: 数据库
+    shape:
+      pdf: 5
+      slides: 0
+      notebooks: 0
+      code: 80
+      notes_md: 12
+      total_content_files: 97
+      week_span:
+      - 5
+      - 5
+    signals:
+      exam_prep_materials: true
+      assignment_lab_materials: true
+      weekly_lecture_arc: true
+    depth_score: 108
+  - code: IWBS001
+    title: Web Systems
+    material: IWBS001-web-systems
+    link: material field
+    topics:
+    - &id122
+      en: exam prep
+      cn: 考前突击
+    - &id128
+      en: Java
+      cn: Java
+    - &id127
+      en: web front-end
+      cn: 前端
+    - &id129
+      en: OOP
+      cn: 面向对象
+    - &id123
+      en: assignments / labs
+      cn: 作业 / Lab
+    shape:
+      pdf: 3
+      slides: 2
+      notebooks: 0
+      code: 2
+      notes_md: 7
+      total_content_files: 17
+      week_span:
+      - 3
+      - 3
+    signals:
+      exam_prep_materials: true
+      assignment_lab_materials: true
+      weekly_lecture_arc: true
+    depth_score: 28
+  topics:
+  - *id120
+  - *id121
+  - *id122
+  - *id123
+  - *id124
+  - *id125
+  - *id126
+  - *id127
+  - *id128
+  - *id129
+  signals:
+    exam_prep_materials: true
+    assignment_lab_materials: true
+    weekly_lecture_arc: true
+  total_depth: 262
+  coverage_summary_en: 'Bilingual tutoring across 5 course(s) at this school. Lecture
+    catch-up. Assignment / lab debug sessions. Exam-prep drills. Typical themes: databases,
+    SQL / databases, exam prep, assignments / labs.'
+  coverage_summary_cn: 本校可辅导约 5 门相关课程。可同步跟课答疑。作业 / Lab 拆题与 debug。考前突击。常见主题：数据库、SQL
+    / 数据库、考前突击、作业 / Lab。。
 - slug: ntu
   university: Nanyang Technological University
   teaching_folder: ntu
@@ -2811,15 +3041,15 @@ universities:
     title: Genetic Algorithms & Machine Learning
     material: EE6407-GENETIC ALGORITHMS & MACHINE LEARNING
     link: material field
-    topics: &id120
+    topics: &id130
     - en: machine learning
       cn: 机器学习
-    - &id124
+    - &id134
       en: algorithms
       cn: 算法
     - en: stats / probability
       cn: 统计 / 概率
-    shape: &id121
+    shape: &id131
       pdf: 28
       slides: 0
       notebooks: 0
@@ -2829,7 +3059,7 @@ universities:
       week_span:
       - 1
       - 8
-    signals: &id122
+    signals: &id132
       exam_prep_materials: false
       assignment_lab_materials: false
       weekly_lecture_arc: true
@@ -2942,24 +3172,24 @@ universities:
     title: Algorithms
     material: EE6407-GENETIC ALGORITHMS & MACHINE LEARNING
     link: material field
-    topics: *id120
-    shape: *id121
-    signals: *id122
+    topics: *id130
+    shape: *id131
+    signals: *id132
     depth_score: 51
   - code: IE0005
     title: Introduction to Data Science and Artificial Intelligence
     material: IE0005
     link: material field
     topics:
-    - &id126
+    - &id136
       en: computer architecture
       cn: 计算机体系结构
     - en: machine learning
       cn: 机器学习
-    - &id125
+    - &id135
       en: stats / probability
       cn: 统计 / 概率
-    - &id127
+    - &id137
       en: Python
       cn: Python
     shape:
@@ -2982,10 +3212,10 @@ universities:
     material: KM6307
     link: material field
     topics:
-    - &id128
+    - &id138
       en: assignments / labs
       cn: 作业 / Lab
-    - &id129
+    - &id139
       en: exam prep
       cn: 考前突击
     shape:
@@ -3008,7 +3238,7 @@ universities:
     material: EE6430 – SPECIAL TOPICS IN MACHINE LEARNING
     link: material field
     topics:
-    - &id123
+    - &id133
       en: machine learning
       cn: 机器学习
     shape:
@@ -3025,13 +3255,13 @@ universities:
       weekly_lecture_arc: false
     depth_score: 9
   topics:
-  - *id123
-  - *id124
-  - *id125
-  - *id126
-  - *id127
-  - *id128
-  - *id129
+  - *id133
+  - *id134
+  - *id135
+  - *id136
+  - *id137
+  - *id138
+  - *id139
   signals:
     exam_prep_materials: true
     assignment_lab_materials: true
@@ -3062,7 +3292,7 @@ universities:
     material: comp10002
     link: material field
     topics: []
-    shape: &id130
+    shape: &id140
       pdf: 13
       slides: 0
       notebooks: 0
@@ -3072,7 +3302,7 @@ universities:
       week_span:
       - 1
       - 12
-    signals: &id131
+    signals: &id141
       exam_prep_materials: false
       assignment_lab_materials: false
       weekly_lecture_arc: true
@@ -3186,7 +3416,7 @@ universities:
     material: comp90050-advanced-db
     link: material field
     topics:
-    - &id132
+    - &id142
       en: databases
       cn: 数据库
     shape:
@@ -3209,7 +3439,7 @@ universities:
     material: math-Term 1
     link: material field
     topics:
-    - &id133
+    - &id143
       en: linear algebra
       cn: 线性代数
     shape:
@@ -3232,15 +3462,15 @@ universities:
     material: comp10002
     link: material field
     topics: []
-    shape: *id130
-    signals: *id131
+    shape: *id140
+    signals: *id141
     depth_score: 49
   - code: COMP2000
     title: COMP 5 Intro. To Numerical Computation In C
     material: COMP20005 - Intro. to Numerical Computation in C
     link: material field
     topics:
-    - &id134
+    - &id144
       en: assignments / labs
       cn: 作业 / Lab
     shape:
@@ -3257,9 +3487,9 @@ universities:
       weekly_lecture_arc: false
     depth_score: 21
   topics:
-  - *id132
-  - *id133
-  - *id134
+  - *id142
+  - *id143
+  - *id144
   signals:
     exam_prep_materials: false
     assignment_lab_materials: true
@@ -3270,232 +3500,6 @@ universities:
     assignments / labs.'
   coverage_summary_cn: 本校可辅导约 5 门相关课程。可同步跟课答疑。作业 / Lab 拆题与 debug。常见主题：数据库、线性代数、作业
     / Lab。。
-- slug: uts
-  university: University of Technology Sydney
-  teaching_folder: uts
-  hand_curated: true
-  course_count: 12
-  linked_course_count: 5
-  courses:
-  - code: '31251'
-    title: Data Structures and Algorithms
-    material: ''
-    link: unlinked
-    topics: []
-    shape: {}
-    signals: {}
-    depth_score: 0
-  - code: '31257'
-    title: Information System Development Methodologies
-    material: ''
-    link: unlinked
-    topics: []
-    shape: {}
-    signals: {}
-    depth_score: 0
-  - code: '32513'
-    title: Advanced Data Analytics Algorithms
-    material: ''
-    link: unlinked
-    topics: []
-    shape: {}
-    signals: {}
-    depth_score: 0
-  - code: '32555'
-    title: Fundamentals of Software Development
-    material: ''
-    link: unlinked
-    topics: []
-    shape: {}
-    signals: {}
-    depth_score: 0
-  - code: '41025'
-    title: Introduction to Software Development
-    material: ''
-    link: unlinked
-    topics: []
-    shape: {}
-    signals: {}
-    depth_score: 0
-  - code: '42028'
-    title: Deep Learning and Convolutional Neural Networks
-    material: ''
-    link: unlinked
-    topics: []
-    shape: {}
-    signals: {}
-    depth_score: 0
-  - code: '42913'
-    title: Social and Information Network Analysis
-    material: ''
-    link: unlinked
-    topics: []
-    shape: {}
-    signals: {}
-    depth_score: 0
-  - code: IDBF001
-    title: Database Fundamentals
-    material: IDBF001-database foundamentals
-    link: material field
-    topics:
-    - en: databases
-      cn: 数据库
-    - &id136
-      en: SQL / databases
-      cn: SQL / 数据库
-    - en: assignments / labs
-      cn: 作业 / Lab
-    shape:
-      pdf: 6
-      slides: 0
-      notebooks: 0
-      code: 0
-      notes_md: 4
-      total_content_files: 13
-      week_span:
-      - 7
-      - 7
-    signals:
-      exam_prep_materials: false
-      assignment_lab_materials: true
-      weekly_lecture_arc: true
-    depth_score: 19
-  - code: INEF001
-    title: Networking Fundamentals
-    material: INEF001-networking
-    link: material field
-    topics:
-    - &id138
-      en: networking
-      cn: 计算机网络
-    - en: assignments / labs
-      cn: 作业 / Lab
-    - &id139
-      en: APIs / HTTP
-      cn: API / HTTP
-    - en: databases
-      cn: 数据库
-    - &id140
-      en: operating systems
-      cn: 操作系统
-    - en: web front-end
-      cn: 前端
-    shape:
-      pdf: 15
-      slides: 0
-      notebooks: 0
-      code: 6
-      notes_md: 10
-      total_content_files: 44
-      week_span:
-      - 1
-      - 11
-    signals:
-      exam_prep_materials: false
-      assignment_lab_materials: true
-      weekly_lecture_arc: true
-    depth_score: 80
-  - code: IPRO001
-    title: Programming 1
-    material: programming1-IPRO001
-    link: material field
-    topics:
-    - en: exam prep
-      cn: 考前突击
-    shape:
-      pdf: 2
-      slides: 0
-      notebooks: 0
-      code: 0
-      notes_md: 0
-      total_content_files: 2
-      week_span: null
-    signals:
-      exam_prep_materials: true
-      assignment_lab_materials: false
-      weekly_lecture_arc: false
-    depth_score: 7
-  - code: IPRO002
-    title: Programming 2
-    material: programming2-IPRO002
-    link: material field
-    topics:
-    - en: Java
-      cn: Java
-    - &id135
-      en: databases
-      cn: 数据库
-    shape:
-      pdf: 4
-      slides: 0
-      notebooks: 0
-      code: 69
-      notes_md: 12
-      total_content_files: 85
-      week_span:
-      - 5
-      - 5
-    signals:
-      exam_prep_materials: false
-      assignment_lab_materials: true
-      weekly_lecture_arc: true
-    depth_score: 91
-  - code: IWBS001
-    title: Web Systems
-    material: IWBS001-web-systems
-    link: material field
-    topics:
-    - &id142
-      en: exam prep
-      cn: 考前突击
-    - &id143
-      en: Java
-      cn: Java
-    - &id141
-      en: web front-end
-      cn: 前端
-    - &id144
-      en: OOP
-      cn: 面向对象
-    - &id137
-      en: assignments / labs
-      cn: 作业 / Lab
-    shape:
-      pdf: 3
-      slides: 2
-      notebooks: 0
-      code: 2
-      notes_md: 7
-      total_content_files: 17
-      week_span:
-      - 3
-      - 3
-    signals:
-      exam_prep_materials: true
-      assignment_lab_materials: true
-      weekly_lecture_arc: true
-    depth_score: 28
-  topics:
-  - *id135
-  - *id136
-  - *id137
-  - *id138
-  - *id139
-  - *id140
-  - *id141
-  - *id142
-  - *id143
-  - *id144
-  signals:
-    exam_prep_materials: true
-    assignment_lab_materials: true
-    weekly_lecture_arc: true
-  total_depth: 225
-  coverage_summary_en: 'Bilingual tutoring across 5 course(s) at this school. Lecture
-    catch-up. Assignment / lab debug sessions. Exam-prep drills. Typical themes: databases,
-    SQL / databases, assignments / labs, networking.'
-  coverage_summary_cn: 本校可辅导约 5 门相关课程。可同步跟课答疑。作业 / Lab 拆题与 debug。考前突击。常见主题：数据库、SQL
-    / 数据库、作业 / Lab、计算机网络。。
 - slug: bristol
   university: University of Bristol
   teaching_folder: bristol-u
@@ -3673,18 +3677,18 @@ universities:
     - en: stats / probability
       cn: 统计 / 概率
     shape:
-      pdf: 36
+      pdf: 38
       slides: 3
       notebooks: 0
       code: 2
-      notes_md: 10
-      total_content_files: 51
+      notes_md: 11
+      total_content_files: 54
       week_span: null
     signals:
       exam_prep_materials: true
       assignment_lab_materials: true
       weekly_lecture_arc: false
-    depth_score: 59
+    depth_score: 62
   - code: CO120
     title: Programming I
     material: ''
@@ -3887,7 +3891,7 @@ universities:
     exam_prep_materials: true
     assignment_lab_materials: true
     weekly_lecture_arc: true
-  total_depth: 173
+  total_depth: 176
   coverage_summary_en: 'Bilingual tutoring across 4 course(s) at this school. Lecture
     catch-up. Assignment / lab debug sessions. Exam-prep drills. Typical themes: exam
     prep, stats / probability, web front-end, graphs.'
@@ -5911,58 +5915,6 @@ universities:
     / lab debug sessions. Exam-prep drills. Typical themes: databases, SQL / databases,
     security, web front-end.'
   coverage_summary_cn: 本校可辅导约 2 门相关课程。作业 / Lab 拆题与 debug。考前突击。常见主题：数据库、SQL / 数据库、安全、前端。。
-- slug: pittsburgh
-  university: University of Pittsburgh
-  teaching_folder: u-pittsburg
-  hand_curated: true
-  course_count: 3
-  linked_course_count: 1
-  courses:
-  - code: CS 0445
-    title: Algorithms and Data Structures
-    material: ''
-    link: unlinked
-    topics: []
-    shape: {}
-    signals: {}
-    depth_score: 0
-  - code: CMPINF 0401
-    title: Intermediate Programming
-    material: ''
-    link: unlinked
-    topics: []
-    shape: {}
-    signals: {}
-    depth_score: 0
-  - code: CS445
-    title: Compinfo401
-    material: compinfo401
-    link: material field
-    topics: []
-    shape:
-      pdf: 5
-      slides: 16
-      notebooks: 0
-      code: 0
-      notes_md: 2
-      total_content_files: 23
-      week_span:
-      - 1
-      - 21
-    signals:
-      exam_prep_materials: false
-      assignment_lab_materials: false
-      weekly_lecture_arc: true
-    depth_score: 71
-  topics: []
-  signals:
-    exam_prep_materials: false
-    assignment_lab_materials: false
-    weekly_lecture_arc: true
-  total_depth: 71
-  coverage_summary_en: Bilingual tutoring across 1 course(s) at this school. Lecture
-    catch-up.
-  coverage_summary_cn: 本校可辅导约 1 门相关课程。可同步跟课答疑。。
 - slug: berkeley
   university: University of California, Berkeley
   teaching_folder: uc-berkeley
@@ -6075,18 +6027,18 @@ universities:
       en: distributed systems
       cn: 分布式系统
     shape:
-      pdf: 0
+      pdf: 1
       slides: 0
       notebooks: 0
       code: 0
-      notes_md: 0
-      total_content_files: 18
+      notes_md: 1
+      total_content_files: 20
       week_span: null
     signals:
       exam_prep_materials: true
       assignment_lab_materials: false
       weekly_lecture_arc: false
-    depth_score: 23
+    depth_score: 25
   - code: MATH54
     title: Linear Algebra and Differential Equations
     material: Math54-linear-algebra-and-differential-equations
@@ -6121,58 +6073,10 @@ universities:
     exam_prep_materials: true
     assignment_lab_materials: false
     weekly_lecture_arc: false
-  total_depth: 70
+  total_depth: 72
   coverage_summary_en: 'Bilingual tutoring across 3 course(s) at this school. Exam-prep
     drills. Typical themes: web front-end, Python, distributed systems, linear algebra.'
   coverage_summary_cn: 本校可辅导约 3 门相关课程。考前突击。常见主题：前端、Python、分布式系统、线性代数。。
-- slug: national-university-of-malaysia
-  university: National University of Malaysia
-  teaching_folder: national-university-of-malaysia
-  hand_curated: true
-  course_count: 2
-  linked_course_count: 1
-  courses:
-  - code: STQD6114
-    title: Data Analytics in R
-    material: ''
-    link: unlinked
-    topics: []
-    shape: {}
-    signals: {}
-    depth_score: 0
-  - code: '6114'
-    title: 非结构化数据分析(R)
-    material: 6114非结构化数据分析(R)
-    link: material field
-    topics:
-    - &id263
-      en: data structures
-      cn: 数据结构
-    shape:
-      pdf: 13
-      slides: 0
-      notebooks: 0
-      code: 9
-      notes_md: 2
-      total_content_files: 64
-      week_span:
-      - 3
-      - 3
-    signals:
-      exam_prep_materials: false
-      assignment_lab_materials: true
-      weekly_lecture_arc: true
-    depth_score: 70
-  topics:
-  - *id263
-  signals:
-    exam_prep_materials: false
-    assignment_lab_materials: true
-    weekly_lecture_arc: true
-  total_depth: 70
-  coverage_summary_en: 'Bilingual tutoring across 1 course(s) at this school. Lecture
-    catch-up. Assignment / lab debug sessions. Typical themes: data structures.'
-  coverage_summary_cn: 本校可辅导约 1 门相关课程。可同步跟课答疑。作业 / Lab 拆题与 debug。常见主题：数据结构。。
 - slug: hku
   university: The University of Hong Kong
   teaching_folder: hku
@@ -6192,11 +6096,11 @@ universities:
     title: Computer Programming
     material: comp1117b
     link: material field
-    topics: &id264
-    - &id267
+    topics: &id263
+    - &id266
       en: assignments / labs
       cn: 作业 / Lab
-    shape: &id265
+    shape: &id264
       pdf: 12
       slides: 0
       notebooks: 0
@@ -6204,7 +6108,7 @@ universities:
       notes_md: 10
       total_content_files: 24
       week_span: null
-    signals: &id266
+    signals: &id265
       exam_prep_materials: false
       assignment_lab_materials: true
       weekly_lecture_arc: false
@@ -6213,9 +6117,9 @@ universities:
     title: Computer Programming
     material: comp1117b
     link: material field
-    topics: *id264
-    shape: *id265
-    signals: *id266
+    topics: *id263
+    shape: *id264
+    signals: *id265
     depth_score: 27
   - code: COMP2113
     title: Programming Technologies
@@ -6312,33 +6216,133 @@ universities:
     material: cs-master-mock-exam
     link: material field
     topics:
-    - &id268
+    - &id267
       en: exam prep
       cn: 考前突击
     shape:
-      pdf: 0
+      pdf: 1
       slides: 0
       notebooks: 0
       code: 0
-      notes_md: 2
-      total_content_files: 2
+      notes_md: 3
+      total_content_files: 4
       week_span: null
     signals:
       exam_prep_materials: false
       assignment_lab_materials: false
       weekly_lecture_arc: false
-    depth_score: 2
+    depth_score: 4
   topics:
+  - *id266
   - *id267
-  - *id268
   signals:
     exam_prep_materials: false
     assignment_lab_materials: true
     weekly_lecture_arc: false
-  total_depth: 69
+  total_depth: 71
   coverage_summary_en: 'Bilingual tutoring across 4 course(s) at this school. Assignment
     / lab debug sessions. Typical themes: assignments / labs, exam prep.'
   coverage_summary_cn: 本校可辅导约 4 门相关课程。作业 / Lab 拆题与 debug。常见主题：作业 / Lab、考前突击。。
+- slug: pittsburgh
+  university: University of Pittsburgh
+  teaching_folder: u-pittsburg
+  hand_curated: true
+  course_count: 3
+  linked_course_count: 1
+  courses:
+  - code: CS 0445
+    title: Algorithms and Data Structures
+    material: ''
+    link: unlinked
+    topics: []
+    shape: {}
+    signals: {}
+    depth_score: 0
+  - code: CMPINF 0401
+    title: Intermediate Programming
+    material: ''
+    link: unlinked
+    topics: []
+    shape: {}
+    signals: {}
+    depth_score: 0
+  - code: CS445
+    title: Compinfo401
+    material: compinfo401
+    link: material field
+    topics: []
+    shape:
+      pdf: 5
+      slides: 16
+      notebooks: 0
+      code: 0
+      notes_md: 2
+      total_content_files: 23
+      week_span:
+      - 1
+      - 21
+    signals:
+      exam_prep_materials: false
+      assignment_lab_materials: false
+      weekly_lecture_arc: true
+    depth_score: 71
+  topics: []
+  signals:
+    exam_prep_materials: false
+    assignment_lab_materials: false
+    weekly_lecture_arc: true
+  total_depth: 71
+  coverage_summary_en: Bilingual tutoring across 1 course(s) at this school. Lecture
+    catch-up.
+  coverage_summary_cn: 本校可辅导约 1 门相关课程。可同步跟课答疑。。
+- slug: national-university-of-malaysia
+  university: National University of Malaysia
+  teaching_folder: national-university-of-malaysia
+  hand_curated: true
+  course_count: 2
+  linked_course_count: 1
+  courses:
+  - code: STQD6114
+    title: Data Analytics in R
+    material: ''
+    link: unlinked
+    topics: []
+    shape: {}
+    signals: {}
+    depth_score: 0
+  - code: '6114'
+    title: 非结构化数据分析(R)
+    material: 6114非结构化数据分析(R)
+    link: material field
+    topics:
+    - &id268
+      en: data structures
+      cn: 数据结构
+    shape:
+      pdf: 13
+      slides: 0
+      notebooks: 0
+      code: 9
+      notes_md: 2
+      total_content_files: 64
+      week_span:
+      - 3
+      - 3
+    signals:
+      exam_prep_materials: false
+      assignment_lab_materials: true
+      weekly_lecture_arc: true
+    depth_score: 70
+  topics:
+  - *id268
+  signals:
+    exam_prep_materials: false
+    assignment_lab_materials: true
+    weekly_lecture_arc: true
+  total_depth: 70
+  coverage_summary_en: 'Bilingual tutoring across 1 course(s) at this school. Lecture
+    catch-up. Assignment / lab debug sessions. Typical themes: data structures.'
+  coverage_summary_cn: 本校可辅导约 1 门相关课程。可同步跟课答疑。作业 / Lab 拆题与 debug。常见主题：数据结构。。
 - slug: nottingham
   university: University of Nottingham
   teaching_folder: u-nottingham
@@ -6881,12 +6885,12 @@ universities:
     link: material field
     topics: []
     shape:
-      pdf: 8
+      pdf: 10
       slides: 0
       notebooks: 0
       code: 15
-      notes_md: 3
-      total_content_files: 29
+      notes_md: 5
+      total_content_files: 33
       week_span:
       - 6
       - 6
@@ -6894,13 +6898,13 @@ universities:
       exam_prep_materials: false
       assignment_lab_materials: true
       weekly_lecture_arc: true
-    depth_score: 35
+    depth_score: 39
   topics: []
   signals:
     exam_prep_materials: false
     assignment_lab_materials: true
     weekly_lecture_arc: true
-  total_depth: 35
+  total_depth: 39
   coverage_summary_en: Bilingual tutoring across 1 course(s) at this school. Lecture
     catch-up. Assignment / lab debug sessions.
   coverage_summary_cn: 本校可辅导约 1 门相关课程。可同步跟课答疑。作业 / Lab 拆题与 debug。。
@@ -7515,8 +7519,8 @@ universities:
   university: Singapore Institute of Management
   teaching_folder: sim
   hand_curated: true
-  course_count: 1
-  linked_course_count: 1
+  course_count: 2
+  linked_course_count: 2
   courses:
   - code: ITSD010
     title: Itsd010 Computing And Cybersecurity Fundamentals
@@ -7536,14 +7540,37 @@ universities:
       assignment_lab_materials: false
       weekly_lecture_arc: false
     depth_score: 12
-  topics: []
+  - code: CSIT127
+    title: Networks and Communications
+    material: CSIT127-Networks and Communications
+    link: material field
+    topics:
+    - &id309
+      en: networking
+      cn: 计算机网络
+    shape:
+      pdf: 4
+      slides: 0
+      notebooks: 0
+      code: 0
+      notes_md: 1
+      total_content_files: 5
+      week_span: null
+    signals:
+      exam_prep_materials: false
+      assignment_lab_materials: false
+      weekly_lecture_arc: false
+    depth_score: 5
+  topics:
+  - *id309
   signals:
     exam_prep_materials: false
     assignment_lab_materials: false
     weekly_lecture_arc: false
-  total_depth: 12
-  coverage_summary_en: Bilingual tutoring across 1 course(s) at this school.
-  coverage_summary_cn: 本校可辅导约 1 门相关课程。。
+  total_depth: 17
+  coverage_summary_en: 'Bilingual tutoring across 2 course(s) at this school. Typical
+    themes: networking.'
+  coverage_summary_cn: 本校可辅导约 2 门相关课程。常见主题：计算机网络。。
 - slug: beijing-normal-university
   university: Beijing Normal University
   teaching_folder: 北师大
@@ -7694,7 +7721,7 @@ universities:
     material: intro-to-r
     link: material field
     topics:
-    - &id309
+    - &id310
       en: web front-end
       cn: 前端
     shape:
@@ -7711,7 +7738,7 @@ universities:
       weekly_lecture_arc: false
     depth_score: 9
   topics:
-  - *id309
+  - *id310
   signals:
     exam_prep_materials: false
     assignment_lab_materials: false
@@ -7732,7 +7759,7 @@ universities:
     material: bu.510.615-python-for-data-analysis
     link: material field
     topics:
-    - &id310
+    - &id311
       en: Python
       cn: Python
     shape:
@@ -7813,7 +7840,7 @@ universities:
     signals: {}
     depth_score: 0
   topics:
-  - *id310
+  - *id311
   signals:
     exam_prep_materials: false
     assignment_lab_materials: false
@@ -8054,16 +8081,16 @@ universities:
     material: computer-architecture
     link: material field
     topics:
-    - &id311
+    - &id312
       en: computer architecture
       cn: 计算机体系结构
     shape:
-      pdf: 0
+      pdf: 1
       slides: 0
       notebooks: 0
       code: 0
-      notes_md: 2
-      total_content_files: 2
+      notes_md: 3
+      total_content_files: 4
       week_span:
       - 2
       - 2
@@ -8071,17 +8098,160 @@ universities:
       exam_prep_materials: false
       assignment_lab_materials: false
       weekly_lecture_arc: true
-    depth_score: 5
+    depth_score: 7
   topics:
-  - *id311
+  - *id312
   signals:
     exam_prep_materials: false
     assignment_lab_materials: false
     weekly_lecture_arc: true
-  total_depth: 5
+  total_depth: 7
   coverage_summary_en: 'Bilingual tutoring across 1 course(s) at this school. Lecture
     catch-up. Typical themes: computer architecture.'
   coverage_summary_cn: 本校可辅导约 1 门相关课程。可同步跟课答疑。常见主题：计算机体系结构。。
+- slug: wollongong
+  university: University of Wollongong
+  teaching_folder: wollongong
+  hand_curated: true
+  course_count: 10
+  linked_course_count: 1
+  courses:
+  - code: CSIT110
+    title: Fundamental Programming with Python
+    material: ''
+    link: unlinked
+    topics: []
+    shape: {}
+    signals: {}
+    depth_score: 0
+  - code: CSIT113
+    title: Problem Solving
+    material: ''
+    link: unlinked
+    topics: []
+    shape: {}
+    signals: {}
+    depth_score: 0
+  - code: CSIT121
+    title: Object Oriented Design and Programming
+    material: ''
+    link: unlinked
+    topics: []
+    shape: {}
+    signals: {}
+    depth_score: 0
+  - code: CSIT127
+    title: Networks and Communications
+    material: CSIT127-Networks and Communications
+    link: material field
+    topics:
+    - &id313
+      en: networking
+      cn: 计算机网络
+    shape:
+      pdf: 4
+      slides: 0
+      notebooks: 0
+      code: 0
+      notes_md: 1
+      total_content_files: 5
+      week_span: null
+    signals:
+      exam_prep_materials: false
+      assignment_lab_materials: false
+      weekly_lecture_arc: false
+    depth_score: 5
+  - code: CSCI203
+    title: Algorithms and Data Structures
+    material: ''
+    link: unlinked
+    topics: []
+    shape: {}
+    signals: {}
+    depth_score: 0
+  - code: CSCI235
+    title: Database Systems
+    material: ''
+    link: unlinked
+    topics: []
+    shape: {}
+    signals: {}
+    depth_score: 0
+  - code: CSCI251
+    title: Advanced Programming
+    material: ''
+    link: unlinked
+    topics: []
+    shape: {}
+    signals: {}
+    depth_score: 0
+  - code: CSCI318
+    title: Software Engineering Practices and Principles
+    material: ''
+    link: unlinked
+    topics: []
+    shape: {}
+    signals: {}
+    depth_score: 0
+  - code: CSCI433
+    title: Machine Learning
+    material: ''
+    link: unlinked
+    topics: []
+    shape: {}
+    signals: {}
+    depth_score: 0
+  - code: CSCI446
+    title: Big Data Analytics
+    material: ''
+    link: unlinked
+    topics: []
+    shape: {}
+    signals: {}
+    depth_score: 0
+  topics:
+  - *id313
+  signals:
+    exam_prep_materials: false
+    assignment_lab_materials: false
+    weekly_lecture_arc: false
+  total_depth: 5
+  coverage_summary_en: 'Bilingual tutoring across 1 course(s) at this school. Typical
+    themes: networking.'
+  coverage_summary_cn: 本校可辅导约 1 门相关课程。常见主题：计算机网络。。
+- slug: university-of-southern-california
+  university: University of Southern California
+  teaching_folder: university-of-southern-california
+  hand_curated: true
+  course_count: 1
+  linked_course_count: 1
+  courses:
+  - code: EE 155
+    title: Introduction to Computer Programming for Electrical Engineers
+    material: EE155-mid2
+    link: material field
+    topics: []
+    shape:
+      pdf: 3
+      slides: 0
+      notebooks: 0
+      code: 0
+      notes_md: 1
+      total_content_files: 4
+      week_span: null
+    signals:
+      exam_prep_materials: false
+      assignment_lab_materials: false
+      weekly_lecture_arc: false
+    depth_score: 4
+  topics: []
+  signals:
+    exam_prep_materials: false
+    assignment_lab_materials: false
+    weekly_lecture_arc: false
+  total_depth: 4
+  coverage_summary_en: Bilingual tutoring across 1 course(s) at this school.
+  coverage_summary_cn: 本校可辅导约 1 门相关课程。。
 - slug: duke-kunshan-university
   university: Duke Kunshan University
   teaching_folder: duke-kunshan-u
@@ -8096,39 +8266,6 @@ universities:
     topics: []
     shape:
       pdf: 0
-      slides: 0
-      notebooks: 0
-      code: 0
-      notes_md: 0
-      total_content_files: 2
-      week_span: null
-    signals:
-      exam_prep_materials: false
-      assignment_lab_materials: false
-      weekly_lecture_arc: false
-    depth_score: 2
-  topics: []
-  signals:
-    exam_prep_materials: false
-    assignment_lab_materials: false
-    weekly_lecture_arc: false
-  total_depth: 2
-  coverage_summary_en: Bilingual tutoring across 1 course(s) at this school.
-  coverage_summary_cn: 本校可辅导约 1 门相关课程。。
-- slug: university-of-southern-california
-  university: University of Southern California
-  teaching_folder: university-of-southern-california
-  hand_curated: true
-  course_count: 1
-  linked_course_count: 1
-  courses:
-  - code: EE 155
-    title: Introduction to Computer Programming for Electrical Engineers
-    material: EE155-mid2
-    link: material field
-    topics: []
-    shape:
-      pdf: 2
       slides: 0
       notebooks: 0
       code: 0
@@ -10148,101 +10285,6 @@ universities:
     depth_score: 0
   - code: CS 486
     title: Introduction to Artificial Intelligence
-    material: ''
-    link: no teaching folder
-    topics: []
-    shape: {}
-    signals: {}
-    depth_score: 0
-  topics: []
-  signals:
-    exam_prep_materials: false
-    assignment_lab_materials: false
-    weekly_lecture_arc: false
-  total_depth: 0
-  coverage_summary_en: Bilingual tutoring across 10 course(s) at this school.
-  coverage_summary_cn: 本校可辅导约 10 门相关课程。。
-- slug: wollongong
-  university: University of Wollongong
-  teaching_folder: ''
-  hand_curated: true
-  course_count: 10
-  linked_course_count: 0
-  courses:
-  - code: CSIT110
-    title: Fundamental Programming with Python
-    material: ''
-    link: no teaching folder
-    topics: []
-    shape: {}
-    signals: {}
-    depth_score: 0
-  - code: CSIT113
-    title: Problem Solving
-    material: ''
-    link: no teaching folder
-    topics: []
-    shape: {}
-    signals: {}
-    depth_score: 0
-  - code: CSIT121
-    title: Object Oriented Design and Programming
-    material: ''
-    link: no teaching folder
-    topics: []
-    shape: {}
-    signals: {}
-    depth_score: 0
-  - code: CSIT127
-    title: Networks and Communications
-    material: ''
-    link: no teaching folder
-    topics: []
-    shape: {}
-    signals: {}
-    depth_score: 0
-  - code: CSCI203
-    title: Algorithms and Data Structures
-    material: ''
-    link: no teaching folder
-    topics: []
-    shape: {}
-    signals: {}
-    depth_score: 0
-  - code: CSCI235
-    title: Database Systems
-    material: ''
-    link: no teaching folder
-    topics: []
-    shape: {}
-    signals: {}
-    depth_score: 0
-  - code: CSCI251
-    title: Advanced Programming
-    material: ''
-    link: no teaching folder
-    topics: []
-    shape: {}
-    signals: {}
-    depth_score: 0
-  - code: CSCI318
-    title: Software Engineering Practices and Principles
-    material: ''
-    link: no teaching folder
-    topics: []
-    shape: {}
-    signals: {}
-    depth_score: 0
-  - code: CSCI433
-    title: Machine Learning
-    material: ''
-    link: no teaching folder
-    topics: []
-    shape: {}
-    signals: {}
-    depth_score: 0
-  - code: CSCI446
-    title: Big Data Analytics
     material: ''
     link: no teaching folder
     topics: []

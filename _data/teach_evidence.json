@@ -282,6 +282,7 @@
     "sim": {
       "preferred_slug": "sim",
       "materials": [
+        "CSIT127-Networks and Communications",
         "ITSD010 Computing and Cybersecurity Fundamentals"
       ]
     },
@@ -543,6 +544,12 @@
       "preferred_slug": "western-university",
       "materials": [
         "ds1000b-data-science-concepts"
+      ]
+    },
+    "wollongong": {
+      "preferred_slug": "wollongong",
+      "materials": [
+        "CSIT127-Networks and Communications"
       ]
     },
     "北师大": {
