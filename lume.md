@@ -2,12 +2,12 @@
 layout: product_landing
 title: Lume
 description: "Cinema, audio, radio, and live TV in one Mac player. Try Lume free for 7 days, then $19 one-time for up to 5 Macs. No subscription."
-keywords: "Lume, macOS video player, VLCKit, yt-dlp, cinema player, A-B loop, live captions, network stream"
+keywords: "Lume, macOS video player, internet radio, live TV, programme guide, audio player, VLCKit, yt-dlp, A-B loop"
 permalink: /lume/
 product_theme: lume
 product_css: /assets/css/lume.css
 product_icon: /assets/images/lume/favicon-32.png
-image: /assets/images/lume/screenshot.png
+image: /assets/images/lume/tv-guide.png
 ---
 
 {% assign lume = site.data.lume %}
@@ -19,24 +19,72 @@ image: /assets/images/lume/screenshot.png
   <section class="lume-hero lume-wrap">
     <div class="lume-hero-copy">
       <h1>Lume</h1>
-      <p class="lume-hero-kicker">Your films. Your music. Your player.</p>
+      <p class="lume-hero-kicker">Cinema. Radio. TV. One Mac app.</p>
       <p class="lume-hero-lede">
-        A native Mac home for films, music, internet radio, and live TV. Open a folder, drop a file, or paste a stream URL. Settle in with cinema controls or an iPod-inspired audio player.
+        Tune into internet radio. Browse live TV with a programme guide. Settle in with a film or your music library. Four dedicated players, together in one native Mac app.
       </p>
       <div class="lume-cta-row">
         <a class="lume-btn lume-btn-primary" href="{{ dl }}">Try free for {{ lume.trial_days }} days</a>
         <a class="lume-btn lume-btn-ghost" href="{{ lume.checkout_url }}">Buy Lume · {{ lume.price }}</a>
       </div>
+      <nav class="lume-mode-links" aria-label="Explore Lume players">
+        <a href="#television">Explore live TV</a>
+        <a href="#radio">Explore radio</a>
+        <a href="#features">Cinema &amp; audio</a>
+      </nav>
       <p class="lume-meta">Apple Silicon · macOS 14+ · {{ lume.price }} one-time · up to {{ lume.activation_limit }} Macs</p>
     </div>
     <div class="lume-hero-visual">
       <img
         class="lume-shot"
-        src="/assets/images/lume/screenshot.png"
-        width="1280"
-        height="800"
-        alt="Lume playing a local MP4 with transport controls">
+        src="/assets/images/lume/tv-guide.png"
+        width="2240"
+        height="1480"
+        alt="Lume TV with channel groups, live preview, and a programme guide">
+      <p class="lume-shot-caption">The TV guide in Lume. Example programme listings shown.</p>
     </div>
+  </section>
+
+  <section class="lume-showcase lume-wrap" aria-labelledby="lume-live-title">
+    <div class="lume-showcase-intro">
+      <p class="lume-features-label">Beyond the play button</p>
+      <h2 id="lume-live-title">Something to listen to.<br>Something to look forward to.</h2>
+      <p>Your stations and channels have a place of their own, with controls made for live listening and watching.</p>
+    </div>
+    <article class="lume-showcase-row" id="radio" aria-labelledby="lume-radio-title">
+      <div class="lume-showcase-copy">
+        <p class="lume-showcase-eyebrow">Internet radio</p>
+        <h3 id="lume-radio-title">Find your next favourite station.</h3>
+        <p>A dedicated receiver for a world of sound. Browse presets by region, search the station list, and tune in without digging through stream URLs.</p>
+        <ul>
+          <li>Regional presets and a searchable station browser.</li>
+          <li>Your own stations, saved from stream URLs.</li>
+          <li>Tuning status, retry, and listening controls in one view.</li>
+        </ul>
+      </div>
+      <figure>
+        <img class="lume-shot" src="/assets/images/lume/radio.png" width="1800" height="1360" loading="lazy"
+             alt="Lume Radio receiver with region navigation, station search, station list, and playback controls">
+        <figcaption class="lume-shot-caption">The radio receiver, shown with regional station presets.</figcaption>
+      </figure>
+    </article>
+    <article class="lume-showcase-row lume-showcase-row-tv" id="television" aria-labelledby="lume-tv-title">
+      <div class="lume-showcase-copy">
+        <p class="lume-showcase-eyebrow">Live television</p>
+        <h3 id="lume-tv-title">See what’s on. Settle into watching.</h3>
+        <p>Browse a timeline of programmes beside a live preview. Choose a channel, check programme details, then switch to Watch mode for the bigger picture.</p>
+        <ul>
+          <li>Channel groups, search, and your own stream URLs.</li>
+          <li>Programme timelines and details where guide data is available.</li>
+          <li>Guide and Watch views, plus full-screen playback.</li>
+        </ul>
+      </div>
+      <figure>
+        <img class="lume-shot" src="/assets/images/lume/tv-guide.png" width="2240" height="1480" loading="lazy"
+             alt="Lume TV guide showing a channel sidebar and programmes aligned on a shared timeline">
+        <figcaption class="lume-shot-caption">The TV interface with example programme listings. Stream availability and guide coverage vary by channel.</figcaption>
+      </figure>
+    </article>
   </section>
 
   <section class="lume-features lume-wrap" id="features">
