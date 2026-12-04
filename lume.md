@@ -1,7 +1,7 @@
 ---
 layout: product_landing
 title: Lume
-description: "Mac cinema player for local files and network streams. VLCKit codecs, yt-dlp URLs, A-B loops, live captions. 7-day trial, then $19."
+description: "Cinema, audio, radio, and live TV in one Mac player. Try Lume free for 7 days, then $19 one-time for up to 5 Macs. No subscription."
 keywords: "Lume, macOS video player, VLCKit, yt-dlp, cinema player, A-B loop, live captions, network stream"
 permalink: /lume/
 product_theme: lume
@@ -10,7 +10,8 @@ product_icon: /assets/images/lume/favicon-32.png
 image: /assets/images/lume/screenshot.png
 ---
 
-{% assign dl = "https://downloads.machygienist.app/releases/Lume-latest.zip" %}
+{% assign lume = site.data.lume %}
+{% assign dl = lume.download_url %}
 
 {% include lume-header.html %}
 
@@ -18,15 +19,15 @@ image: /assets/images/lume/screenshot.png
   <section class="lume-hero lume-wrap">
     <div class="lume-hero-copy">
       <h1>Lume</h1>
-      <p class="lume-hero-kicker">Cinema chrome. Real codecs.</p>
+      <p class="lume-hero-kicker">Your films. Your music. Your player.</p>
       <p class="lume-hero-lede">
-        A Mac player for local files and network streams. Open a folder, drop a file, or paste a URL. Built on VLCKit.
+        A native Mac home for films, music, internet radio, and live TV. Open a folder, drop a file, or paste a stream URL. Settle in with cinema controls or an iPod-inspired audio player.
       </p>
       <div class="lume-cta-row">
-        <a class="lume-btn lume-btn-primary" href="{{ dl }}">Download for Mac</a>
-        <a class="lume-btn lume-btn-ghost" href="#features">Features</a>
+        <a class="lume-btn lume-btn-primary" href="{{ dl }}">Try free for {{ lume.trial_days }} days</a>
+        <a class="lume-btn lume-btn-ghost" href="{{ lume.checkout_url }}">Buy Lume · {{ lume.price }}</a>
       </div>
-      <p class="lume-meta">Apple Silicon · macOS 14+ · 7-day trial · $19 one-time</p>
+      <p class="lume-meta">Apple Silicon · macOS 14+ · {{ lume.price }} one-time · up to {{ lume.activation_limit }} Macs</p>
     </div>
     <div class="lume-hero-visual">
       <img
@@ -74,10 +75,44 @@ image: /assets/images/lume/screenshot.png
         <p>Floating picture-in-picture sizes, always-on-top, fullscreen, keyboard map.</p>
       </li>
       <li class="lume-feature">
+        <h3>Audio with character</h3>
+        <p>An iPod-inspired player for your music library, audiobooks, bookmarks, and sleep timer.</p>
+      </li>
+      <li class="lume-feature">
+        <h3>Internet radio</h3>
+        <p>Browse stations by region, search for a favourite, or add your own stream URL.</p>
+      </li>
+      <li class="lume-feature">
+        <h3>Live television</h3>
+        <p>Browse channels and programme listings, then switch from the guide to a focused Watch view. Guide coverage varies by channel.</p>
+      </li>
+      <li class="lume-feature">
         <h3>One-time license</h3>
-        <p>Full trial for seven days. Then $19 via Polar. No subscription.</p>
+        <p>Full trial for {{ lume.trial_days }} days. Then {{ lume.price }} for up to {{ lume.activation_limit }} Macs. No subscription.</p>
       </li>
     </ul>
+  </section>
+  <section class="lume-pricing lume-wrap" id="pricing" aria-labelledby="lume-pricing-title">
+    <div>
+      <p class="lume-features-label">Make it yours</p>
+      <h2 id="lume-pricing-title">One purchase. Up to {{ lume.activation_limit }} Macs.</h2>
+      <p class="lume-price">{{ lume.price }} <span>one-time</span></p>
+      <p class="lume-pricing-copy">Try every feature for {{ lume.trial_days }} days from first launch. Buy a personal license when you’re ready to keep playing. No subscription.</p>
+      <div class="lume-cta-row">
+        <a class="lume-btn lume-btn-primary" href="{{ lume.checkout_url }}">Buy Lume · {{ lume.price }}</a>
+        <a class="lume-btn lume-btn-ghost" href="{{ dl }}">Download free trial</a>
+      </div>
+      <p class="lume-meta">Secure checkout through Polar. Any applicable taxes are shown at checkout.</p>
+    </div>
+    <div class="lume-activation">
+      <h3>From checkout to playback</h3>
+      <ol>
+        <li>Buy Lume through Polar.</li>
+        <li>Copy your license key from Polar’s customer portal.</li>
+        <li>Open Lume’s License window, paste your key, and choose Activate.</li>
+      </ol>
+      <p>Moving to another Mac? Deactivate the old Mac in Lume to free an activation. <a href="/lume/support/">Get help with your license</a>.</p>
+    </div>
   </section>
 </main>
 

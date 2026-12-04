@@ -8,7 +8,8 @@ product_css: /assets/css/lume.css
 product_icon: /assets/images/lume/favicon-32.png
 ---
 
-{% assign dl = "https://downloads.machygienist.app/releases/Lume-latest.zip" %}
+{% assign lume = site.data.lume %}
+{% assign dl = lume.download_url %}
 {% include lume-header.html %}
 
 <main class="lume-legal lume-wrap">
@@ -45,16 +46,26 @@ product_icon: /assets/images/lume/favicon-32.png
     <div class="lume-faq-item">
       <h3>How does the trial work?</h3>
       <p>
-        Full features for seven days from first launch. After that, buy a one-time license ($19 via Polar) to keep
-        playing. No subscription.
+        Full features for {{ lume.trial_days }} days from first launch. After that,
+        <a href="{{ lume.checkout_url }}">buy a one-time license for {{ lume.price }}</a>
+        to keep playing on up to {{ lume.activation_limit }} Macs. No subscription.
       </p>
     </div>
 
     <div class="lume-faq-item">
       <h3>How do I activate a license?</h3>
       <p>
-        Purchase through Polar checkout, then paste the license key in Lume (License / Activate). Activation uses
-        Polar’s customer portal API on your Mac.
+        <a href="{{ lume.checkout_url }}">Purchase through Polar checkout</a>, then copy your license key from
+        Polar’s customer portal. Open Lume’s License window, paste the key, and choose Activate.
+      </p>
+    </div>
+
+    <div class="lume-faq-item">
+      <h3>How many Macs can I use?</h3>
+      <p>
+        A personal license covers up to {{ lume.activation_limit }} Macs you own or control. To move an activation,
+        open the License window on the old Mac and choose Deactivate this Mac, then activate on the new Mac.
+        If you can’t access the old Mac, use the activation controls in Polar’s customer portal or contact support.
       </p>
     </div>
 

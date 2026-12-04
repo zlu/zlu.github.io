@@ -1,10 +1,11 @@
-{% assign dl = "https://downloads.machygienist.app/releases/Lume-latest.zip" %}
+{% assign dl = site.data.lume.download_url %}
 <footer class="lume-footer lume-wrap">
   <span>Lume · by <a href="/">zlu.me</a></span>
   <span class="lume-footer-links">
     <a href="/lume/privacy/">Privacy</a>
     <a href="/lume/terms/">Terms</a>
     <a href="/lume/support/">Support</a>
+    <a href="{{ site.data.lume.checkout_url }}">Buy Lume · {{ site.data.lume.price }}</a>
     <a href="{{ dl }}">Download</a>
   </span>
 </footer>

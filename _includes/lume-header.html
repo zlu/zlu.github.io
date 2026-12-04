@@ -1,8 +1,12 @@
-{% assign dl = "https://downloads.machygienist.app/releases/Lume-latest.zip" %}
+{% assign dl = site.data.lume.download_url %}
 <header class="lume-header lume-wrap">
   <a class="lume-brand" href="/lume/">
     <img src="/assets/images/lume/icon.png" width="36" height="36" alt="">
     <span>Lume</span>
   </a>
-  <a class="lume-header-dl" href="{{ dl }}">Download</a>
+  <nav class="lume-header-links" aria-label="Lume navigation">
+    <a href="/lume/#pricing">Pricing</a>
+    <a href="/lume/support/">Support</a>
+    <a class="lume-header-dl" href="{{ dl }}">Download</a>
+  </nav>
 </header>
